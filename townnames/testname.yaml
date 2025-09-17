@@ -2,7 +2,11 @@ available: true
 id: 0
 mainset:
 - names: []
-- names: []
+- names:
+  - name: Lizer
+    probability: 1
+  - name: Ton
+    probability: 1
 name: Testname
 source: null
 subsets: []
